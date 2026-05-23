@@ -112,6 +112,15 @@ Customize the primary color scheme in:
 
 ## Deployment
 
+### Netlify
+This project is ready for Netlify deployment with the included `netlify.toml` file.
+
+Use these settings if you connect the repo manually:
+- Build command: `npm run build`
+- Publish directory: `dist`
+
+The redirect rule keeps React Router routes working on refresh and direct page loads.
+
 ### Build for Production
 ```bash
 npm run build

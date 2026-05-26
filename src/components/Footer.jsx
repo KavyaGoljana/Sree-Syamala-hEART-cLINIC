@@ -1,14 +1,13 @@
 import { Link } from 'react-router-dom'
-import { Phone, Mail, MapPin, Linkedin, Twitter, Facebook } from 'lucide-react'
+import { Phone, Mail, MapPin, Facebook } from 'lucide-react'
 
 export default function Footer({ onAppointmentClick }) {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="bg-gradient-to-b from-[#1a1a1a] to-[#0f0f0f] text-white pt-20 pb-8">
+    <footer className="site-footer text-white pt-20 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-          {/* Brand */}
           <div>
             <h3 className="text-xl font-bold mb-2" style={{ fontFamily: "'Playfair Display', serif" }}>
               Sree Syamala
@@ -19,7 +18,6 @@ export default function Footer({ onAppointmentClick }) {
             </p>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h4 className="font-semibold text-white mb-6">Navigation</h4>
             <ul className="space-y-3">
@@ -39,7 +37,6 @@ export default function Footer({ onAppointmentClick }) {
             </ul>
           </div>
 
-          {/* Contact Info */}
           <div>
             <h4 className="font-semibold text-white mb-6">Contact</h4>
             <div className="space-y-4">
@@ -58,18 +55,16 @@ export default function Footer({ onAppointmentClick }) {
             </div>
           </div>
 
-          {/* Social & CTA */}
           <div>
             <h4 className="font-semibold text-white mb-6">Connect</h4>
             <div className="flex space-x-4 mb-6">
-              <a href="#" className="w-10 h-10 bg-white/10 hover:bg-[#EF4444] rounded-lg flex items-center justify-center transition">
+              <a
+                href="https://www.facebook.com/SreeShyamalaheartclinic/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/10 hover:bg-[#EF4444] rounded-lg flex items-center justify-center transition"
+              >
                 <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-white/10 hover:bg-[#EF4444] rounded-lg flex items-center justify-center transition">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-white/10 hover:bg-[#EF4444] rounded-lg flex items-center justify-center transition">
-                <Linkedin className="w-5 h-5" />
               </a>
             </div>
             <button
@@ -81,7 +76,6 @@ export default function Footer({ onAppointmentClick }) {
           </div>
         </div>
 
-        {/* Divider */}
         <div className="border-t border-white/10 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-xs">

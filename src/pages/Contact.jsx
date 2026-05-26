@@ -3,12 +3,9 @@ import { MapPin, Clock, Phone } from 'lucide-react'
 export default function Contact() {
   return (
     <div className="pt-20">
-      {/* Main Contact Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F5F1E8]">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 page-heart-surface reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-
-            {/* Left: Google Maps Embed */}
             <div className="rounded-xl overflow-hidden shadow-xl h-96 lg:h-full min-h-[500px] hover:shadow-2xl transition-all duration-300">
               <iframe
                 src="https://www.google.com/maps?q=Sree+Syamala+Heart+Clinic+Hyderabad&output=embed"
@@ -23,10 +20,7 @@ export default function Contact() {
               />
             </div>
 
-            {/* Right: Contact Information */}
             <div className="space-y-8">
-
-              {/* Heading */}
               <div>
                 <p className="text-[#DC2626] font-semibold text-xs uppercase tracking-widest mb-2">
                   Contact
@@ -36,7 +30,6 @@ export default function Contact() {
                 </h2>
               </div>
 
-              {/* Address */}
               <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
                 <h3 className="text-xl font-serif text-[#DC2626] mb-4 flex items-center gap-2">
                   <MapPin className="w-5 h-5" />
@@ -53,7 +46,6 @@ export default function Contact() {
                 </p>
               </div>
 
-              {/* Hours */}
               <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
                 <h3 className="text-xl font-serif text-[#DC2626] mb-4 flex items-center gap-2">
                   <Clock className="w-5 h-5" />
@@ -61,18 +53,12 @@ export default function Contact() {
                 </h3>
 
                 <p className="text-gray-700 text-sm font-medium">
-                  <span className="font-semibold">
-                    Monday – Saturday
-                  </span>
+                  <span className="font-semibold">Monday – Saturday</span>
                   <br />
-
-                  <span className="text-lg text-[#DC2626] font-bold">
-                    5:00 PM – 7:00 PM
-                  </span>
+                  <span className="text-lg text-[#DC2626] font-bold">5:00 PM – 7:00 PM</span>
                 </p>
               </div>
 
-              {/* Phone */}
               <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
                 <h3 className="text-xl font-serif text-[#DC2626] mb-4 flex items-center gap-2">
                   <Phone className="w-5 h-5" />
@@ -87,7 +73,17 @@ export default function Contact() {
                 </a>
               </div>
 
-              {/* Get Directions Button */}
+              <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition">
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  You can also view Dr. Mukhesh Rao&apos;s Apollo profile here: <a
+                    href="https://www.apollohospitals.com/doctors/cardiologist/hyderabad/dr-v-mukhesh-rao"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#DC2626] underline"
+                  >Apollo Hospitals profile</a>
+                </p>
+              </div>
+
               <a
                 href="https://maps.app.goo.gl/4u3BAmYLsqJC378MA"
                 target="_blank"
@@ -96,7 +92,6 @@ export default function Contact() {
               >
                 Get Directions
               </a>
-
             </div>
           </div>
         </div>

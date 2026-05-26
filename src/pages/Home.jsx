@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Heart, HeartPulse, Zap, Pill, BarChart3, Stethoscope, Beaker } from 'lucide-react'
+import HeroReveal from '../components/HeroReveal'
 
 export default function Home({ onAppointmentClick }) {
   const [activeTestimonial, setActiveTestimonial] = useState(0)
@@ -88,42 +89,43 @@ export default function Home({ onAppointmentClick }) {
   ]
 
   return (
-    <div className="min-h-screen bg-white">
-      {/* Hero Section - Background Image (16:9, centered text, left tint) */}
-      <section
-        className="relative w-full bg-cover bg-center"
-        style={{ backgroundImage: "url('/images/bg.png')", backgroundSize: 'cover', backgroundPosition: 'center' }}
-      >
-        {/* force 16:9 box */}
-        <div style={{ paddingTop: '56.25%' }} />
+    <div className="min-h-screen">
+      <section className="relative overflow-hidden py-0 reveal-on-scroll page-heart-hero">
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(2,6,23,0.96),rgba(76,29,29,0.86))]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(248,113,113,0.28),transparent_24%),radial-gradient(circle_at_bottom_right,_rgba(220,38,38,0.2),transparent_20%)]" />
 
-        {/* overlays: subtle full overlay + left->right gradient for darker left tint */}
-        <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-black/20" />
-          <div
-            className="absolute inset-y-0 left-0 w-full"
-            style={{
-              background: 'linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 25%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0) 85%)'
-            }}
-          />
-        </div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.05fr,0.95fr] gap-10 lg:gap-14 items-center">
+            <div className="text-left text-white max-w-2xl">
+              <p className="text-red-100 font-semibold mb-4">Sree Syamala Heart Clinic</p>
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold mb-6">
+                Dr. Mukhesh V. Rao — Cardiology Specialist
+              </h1>
+              <p className="mb-6 text-lg text-red-50/95">
+                33 years of experience • Interventional cardiology • Patient-first care in Hyderabad
+              </p>
+              <div className="flex flex-wrap justify-start gap-4 mb-5">
+                <button onClick={onAppointmentClick} className="bg-[#DC2626] text-white px-6 py-3 rounded-full font-semibold">Book Appointment</button>
+                <Link to="/contact" className="border border-white/80 text-white px-6 py-3 rounded-full">Contact</Link>
+              </div>
+              <a
+                href="https://www.apollohospitals.com/doctors/cardiologist/hyderabad/dr-v-mukhesh-rao"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center text-sm font-semibold text-red-100 hover:text-white"
+              >
+                View Apollo Hospitals profile →
+              </a>
+            </div>
 
-        {/* left-aligned content */}
-        <div className="absolute inset-0 z-10 flex items-center justify-start px-6 md:px-12">
-          <div className="max-w-2xl text-left text-white ml-2 md:ml-8">
-            <p className="text-red-200 font-semibold mb-4">Sree Syamala Heart Clinic</p>
-            <h1 className="text-4xl sm:text-6xl font-serif font-bold mb-6">Dr. Mukhesh V. Rao — Cardiology Specialist</h1>
-            <p className="mb-6 text-lg">33 years of experience • Interventional cardiology • Patient-first care in Hyderabad</p>
-            <div className="flex justify-start gap-4">
-              <button onClick={onAppointmentClick} className="bg-[#DC2626] text-white px-6 py-3 rounded-full font-semibold">Book Appointment</button>
-              <Link to="/contact" className="border border-white text-white px-6 py-3 rounded-full">Contact</Link>
+            <div className="w-full flex justify-center lg:justify-end">
+              <HeroReveal />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Stats Section - Minimal Style */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-b border-gray-100">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 page-heart-surface border-b border-gray-100/75 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             {stats.map((stat, idx) => (
@@ -137,7 +139,7 @@ export default function Home({ onAppointmentClick }) {
       </section>
 
       {/* Services Section - Refined Grid */}
-      <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
             <h2 className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-4">
@@ -165,7 +167,7 @@ export default function Home({ onAppointmentClick }) {
       </section>
 
       {/* Why Choose Section - Elegant */}
-      <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
             <h2 className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-4">
@@ -192,7 +194,7 @@ export default function Home({ onAppointmentClick }) {
       </section>
 
       {/* CTA Section - Premium */}
-      <section className="burgundy-gradient text-white py-24 px-4 sm:px-6 lg:px-8 text-center">
+      <section className="burgundy-gradient text-white py-24 px-4 sm:px-6 lg:px-8 text-center reveal-on-scroll">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-6xl md:text-7xl font-serif font-bold mb-6">Your Heart Deserves Excellence</h2>
           <p className="text-xl text-red-100 mb-10">Experience world-class cardiac care from India's most trusted cardiologist.</p>

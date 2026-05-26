@@ -1,0 +1,135 @@
+.heart-bg-shell {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+  --blood-intensity: 0;
+}
+
+.heart-bg-gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(248, 113, 113, 0.22), transparent 24%),
+    radial-gradient(circle at 80% 30%, rgba(252, 165, 165, 0.18), transparent 22%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(254, 242, 242, 0.9));
+}
+
+body.theme-dark .heart-bg-gradient {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(248, 113, 113, 0.16), transparent 24%),
+    radial-gradient(circle at 80% 30%, rgba(252, 165, 165, 0.14), transparent 22%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(30, 41, 59, 0.92));
+}
+
+.heart-bg-particles {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(220, 38, 38, 0.12), transparent 1.2%),
+    radial-gradient(circle at 86% 24%, rgba(248, 113, 113, 0.12), transparent 1.1%),
+    radial-gradient(circle at 75% 76%, rgba(244, 63, 94, 0.1), transparent 1.2%),
+    radial-gradient(circle at 18% 82%, rgba(252, 165, 165, 0.1), transparent 1.1%);
+  opacity: calc(0.7 + var(--blood-intensity) * 0.35);
+  animation: particleDrift 14s ease-in-out infinite alternate;
+}
+
+.heart-drop {
+  position: absolute;
+  bottom: -5%;
+  width: 12px;
+  height: 58px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(160, 13, 13, 0.98), rgba(98, 8, 8, 0.82));
+  box-shadow: 0 0 26px rgba(220, 38, 38, 0.28);
+  opacity: calc(0.08 + var(--blood-intensity) * 0.55);
+  animation: bloodDrip 6s linear infinite;
+}
+
+.heart-bg-heart {
+  position: absolute;
+  opacity: calc(0.14 + var(--blood-intensity) * 0.12);
+  width: 48vw;
+  height: auto;
+  filter: drop-shadow(0 0 40px rgba(220, 38, 38, 0.18));
+}
+
+.heart-bg-heart-one {
+  top: -12%;
+  left: -5%;
+  animation: driftPulse 18s ease-in-out infinite alternate;
+}
+
+.heart-bg-heart-two {
+  bottom: -10%;
+  right: -5%;
+  animation: driftPulseReverse 20s ease-in-out infinite alternate;
+}
+
+.heart-bg-path {
+  fill: none;
+  stroke: #dc2626;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 36px;
+  stroke-dasharray: 6423;
+  stroke-dashoffset: 12423;
+  animation: drawHeart 18s linear infinite;
+}
+
+@keyframes drawHeart {
+  0% {
+    stroke-dashoffset: 12423;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes driftPulse {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(18px, -12px, 0) scale(1.05);
+  }
+}
+
+@keyframes driftPulseReverse {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-16px, 10px, 0) scale(1.04);
+  }
+}
+
+@keyframes particleDrift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(8px, -10px, 0);
+  }
+}
+
+@keyframes bloodDrip {
+  0% {
+    transform: translateY(0) scaleY(0.75);
+    opacity: 0;
+  }
+  12% {
+    opacity: calc(0.14 + var(--blood-intensity) * 0.38);
+  }
+  100% {
+    transform: translateY(-120vh) scaleY(1.2);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .heart-bg-heart {
+    width: 72vw;
+  }
+}

@@ -1,10 +1,12 @@
 import { Award, Target, Users, Briefcase } from 'lucide-react'
+import VideoCarousel from '../components/VideoCarousel'
+import AwardsGallery from '../components/AwardsGallery'
 
 export default function About() {
   return (
     <div className="pt-20">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-white via-gray-50 to-blue-50 py-20 px-4 sm:px-6 lg:px-8">
+      <section className="page-heart-hero py-20 px-4 sm:px-6 lg:px-8 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             About Dr. Mukhesh V. Rao
@@ -16,7 +18,7 @@ export default function About() {
       </section>
 
       {/* Doctor Profile */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Profile Image Placeholder */}
@@ -57,7 +59,16 @@ export default function About() {
                 </div>
               </div>
 
-              <div className="space-y-3">
+              <a
+                href="https://www.apollohospitals.com/doctors/cardiologist/hyderabad/dr-v-mukhesh-rao"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-full bg-[#DC2626] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-red-500/30 transition hover:bg-[#b91c1c]"
+              >
+                View Apollo Hospitals profile →
+              </a>
+
+              <div className="space-y-3 mt-8">
                 <h3 className="font-bold text-gray-900">Current Position:</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start space-x-2">
@@ -80,7 +91,7 @@ export default function About() {
       </section>
 
       {/* Qualifications */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Academic Excellence
@@ -154,7 +165,7 @@ export default function About() {
       </section>
 
       {/* Philosophy */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Our Philosophy
@@ -186,7 +197,7 @@ export default function About() {
       </section>
 
       {/* Values */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Our Core Values
@@ -205,6 +216,28 @@ export default function About() {
                 <p className="text-gray-600 text-sm">{value.desc}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-16">
+            <h3 className="text-3xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
+              Know More
+            </h3>
+            <div className="h-1 w-16 bg-[#EF4444] mx-auto mb-8"></div>
+            <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
+              Swipe through the rotating video cylinder to explore patient stories, educational content, and insights from Dr. Rao.
+            </p>
+            <VideoCarousel />
+          </div>
+
+          <div className="mt-20">
+            <h3 className="text-3xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
+              Awards & Credibility
+            </h3>
+            <div className="h-1 w-16 bg-[#EF4444] mx-auto mb-4"></div>
+            <p className="text-center text-gray-600 max-w-3xl mx-auto mb-10">
+              A showcase of the certifications, recognitions, and professional milestones that reflect the trust and credibility behind the clinic.
+            </p>
+            <AwardsGallery />
           </div>
         </div>
       </section>

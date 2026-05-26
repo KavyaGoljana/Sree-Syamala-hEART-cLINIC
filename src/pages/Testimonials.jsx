@@ -39,7 +39,7 @@ export default function Testimonials() {
   return (
     <div className="pt-20">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-white via-gray-50 to-blue-50 py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+      <section className="page-heart-hero py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden reveal-on-scroll">
         <div className="absolute -top-10 -left-10 w-80 h-80 opacity-60">
           <img src="/images/hear2.webp" alt="Heart decoration" className="w-full h-full object-cover rounded-full" />
         </div>
@@ -61,7 +61,7 @@ export default function Testimonials() {
       </section>
 
       {/* Reviews Grid */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {allReviews.map((review, idx) => (
@@ -97,7 +97,7 @@ export default function Testimonials() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-12" style={{ fontFamily: "'Playfair Display', serif" }}>
             Patient Satisfaction Metrics
@@ -120,7 +120,7 @@ export default function Testimonials() {
       </section>
 
       {/* Why Patients Trust Us */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Why Patients Trust Dr. Mukhesh V. Rao
@@ -164,7 +164,7 @@ export default function Testimonials() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#DC2626] to-[#991B1B]">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#DC2626] to-[#991B1B] reveal-on-scroll">
         <div className="max-w-4xl mx-auto text-center text-white">
           <h2 className="text-4xl font-bold mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Join Our Satisfied Patients

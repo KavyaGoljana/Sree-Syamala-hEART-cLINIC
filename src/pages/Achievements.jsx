@@ -57,7 +57,7 @@ export default function Achievements() {
   return (
     <div className="pt-20">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-white via-gray-50 to-blue-50 py-20 px-4 sm:px-6 lg:px-8">
+      <section className="page-heart-hero py-20 px-4 sm:px-6 lg:px-8 reveal-on-scroll">
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Achievements & Accolades
@@ -69,7 +69,7 @@ export default function Achievements() {
       </section>
 
       {/* Awards & Recognition */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Awards & Recognition
@@ -101,7 +101,7 @@ export default function Achievements() {
       </section>
 
       {/* Professional Credentials */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Professional Credentials
@@ -151,7 +151,7 @@ export default function Achievements() {
       </section>
 
       {/* Experience Highlights */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Training & Experience
@@ -170,7 +170,7 @@ export default function Achievements() {
       </section>
 
       {/* Publications & Presentations */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
             Academic Contributions
@@ -194,7 +194,7 @@ export default function Achievements() {
       </section>
 
       {/* Key Statistics */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-12" style={{ fontFamily: "'Playfair Display', serif" }}>
             By The Numbers

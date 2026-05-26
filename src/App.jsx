@@ -5,6 +5,7 @@ import Footer from './components/Footer'
 import AppointmentModal from './components/AppointmentModal'
 import PulseLoader from './components/PulseLoader'
 import HeartBackground from './components/HeartBackground'
+import BlobCursor from './components/BlobCursor'
 
 // Pages
 import Home from './pages/Home'
@@ -92,6 +93,7 @@ function AppShell() {
       {showAppointmentModal && (
         <AppointmentModal onClose={() => setShowAppointmentModal(false)} />
       )}
+      <BlobCursor />
     </div>
   )
 }

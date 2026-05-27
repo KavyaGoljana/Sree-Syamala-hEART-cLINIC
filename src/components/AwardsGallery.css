@@ -1,3 +1,43 @@
+.awards-main-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+.awards-main-card {
+  flex: 0 0 auto;
+  max-width: 600px;
+  width: 100%;
+  border: 0;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  padding: 0;
+}
+
+.awards-main-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 28px 90px rgba(220, 38, 38, 0.22);
+}
+
+.awards-main-img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+body.theme-dark .awards-main-card {
+  background: rgba(15, 23, 42, 0.95);
+  box-shadow: 0 20px 60px rgba(2, 6, 23, 0.5);
+}
+
 .awards-carousel-shell {
   width: 100%;
   overflow: hidden;
@@ -47,7 +87,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.25rem;
+  padding: 1rem;
   z-index: 9999;
   isolation: isolate;
   overflow: auto;
@@ -55,10 +95,10 @@
 
 .certificate-modal-card {
   position: relative;
-  width: min(100%, 1120px);
-  max-height: calc(100vh - 2.5rem);
+  width: min(90vw, 900px);
+  max-height: calc(100vh - 4rem);
   border-radius: 1.5rem;
-  overflow: auto;
+  overflow: hidden;
   background: #fff;
   box-shadow: 0 30px 80px rgba(15, 23, 42, 0.35);
   display: block;
@@ -66,8 +106,8 @@
 
 .certificate-modal-image {
   width: 100%;
-  max-width: 100%;
-  max-height: calc(100vh - 5rem);
+  height: auto;
+  max-height: calc(100vh - 6rem);
   object-fit: contain;
   display: block;
   background: #fff;

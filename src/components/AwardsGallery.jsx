@@ -25,6 +25,7 @@ const marqueeCards = [...certificates, ...certificates]
 
 export default function AwardsGallery() {
   const [selectedImage, setSelectedImage] = useState(null)
+  const featuredCertificate = 'skm_c224e23110220510_0005.jpg'
 
   useEffect(() => {
     if (!selectedImage) {
@@ -32,8 +33,6 @@ export default function AwardsGallery() {
       return
     }
 
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
-    document.documentElement.scrollTop = 0
     document.body.style.overflow = 'hidden'
 
     return () => {
@@ -43,6 +42,25 @@ export default function AwardsGallery() {
 
   return (
     <>
+      {/* Featured Main Certificate */}
+      <div className="awards-main-container">
+        <button
+          type="button"
+          className="awards-main-card"
+          onClick={() => setSelectedImage(featuredCertificate)}
+          role="img"
+          aria-label="Current award - Click to expand"
+        >
+          <img
+            src={`/certificates/${featuredCertificate}`}
+            alt="current award"
+            className="awards-main-img"
+            loading="lazy"
+          />
+        </button>
+      </div>
+
+      {/* Certificate Carousel */}
       <div className="awards-carousel-shell">
         <div className="awards-carousel-track">
           {marqueeCards.map((file, index) => (
@@ -64,6 +82,7 @@ export default function AwardsGallery() {
         </div>
       </div>
 
+      {/* Certificate Modal */}
       {selectedImage && (
         <div className="certificate-modal-backdrop" onClick={() => setSelectedImage(null)}>
           <div className="certificate-modal-card" onClick={(event) => event.stopPropagation()}>

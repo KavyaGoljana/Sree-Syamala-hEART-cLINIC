@@ -96,13 +96,20 @@ export default function Contact() {
           </div>
 
           {/* Map or Additional Info */}
-          <div className="bg-gradient-to-br from-gray-100 to-gray-50 rounded-lg p-8 flex flex-col justify-between">
+          <div className="bg-gradient-to-br from-gray-100 to-gray-50 rounded-lg p-8 flex flex-col justify-between contact-visit-card">
             <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Visit Our Clinic</h3>
-              <p className="text-gray-600 mb-6 leading-relaxed">
-                Located in the heart of Hyderabad's medical district, our state-of-the-art clinic is easily accessible 
-                and equipped with modern diagnostic facilities.
-              </p>
+              <h3 className="text-2xl font-bold contact-visit-title mb-4">Visit Our Clinic</h3>
+              <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm mb-6">
+                <h4 className="text-lg font-semibold text-gray-900 mb-3">Address</h4>
+                <p className="text-gray-700 leading-relaxed">
+                  Sree Syamala Heart Clinic<br />
+                  Shop No. 7, Ground Floor, Rajanigandha Complex,<br />
+                  Dilsukh Nagar Main Rd, VR Colony,<br />
+                  Near Metro Pillar No 1563,<br />
+                  Chaitanyapuri, Kothapet, Hyderabad,<br />
+                  Telangana 500060.
+                </p>
+              </div>
 
               <div className="space-y-4 mb-8">
                 <div className="flex items-center space-x-3">

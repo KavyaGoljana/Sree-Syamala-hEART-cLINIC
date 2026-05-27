@@ -1,6 +1,5 @@
 import { Award, Target, Users, Briefcase } from 'lucide-react'
 import VideoCarousel from '../components/VideoCarousel'
-import AwardsGallery from '../components/AwardsGallery'
 
 export default function About() {
   return (
@@ -229,16 +228,6 @@ export default function About() {
             <VideoCarousel />
           </div>
 
-          <div className="mt-20">
-            <h3 className="text-3xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
-              Awards & Credibility
-            </h3>
-            <div className="h-1 w-16 bg-[#EF4444] mx-auto mb-4"></div>
-            <p className="text-center text-gray-600 max-w-3xl mx-auto mb-10">
-              A showcase of the certifications, recognitions, and professional milestones that reflect the trust and credibility behind the clinic.
-            </p>
-            <AwardsGallery />
-          </div>
         </div>
       </section>
     </div>

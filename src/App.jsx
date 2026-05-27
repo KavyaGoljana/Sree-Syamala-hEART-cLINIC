@@ -35,7 +35,30 @@ function AppShell() {
   }, [])
 
   useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+    document.documentElement.scrollTop = 0
+  }, [])
+
+  useEffect(() => {
     if (!hasBooted.current) return
+
+    setLoading(true)
+    const timer = window.setTimeout(() => setLoading(false), 700)
+
+    return () => window.clearTimeout(timer)
+  }, [location.pathname])
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      window.history.scrollRestoration = 'manual'
+    }
+  }, [])
+
+  useEffect(() => {
+    if (!hasBooted.current) return
+
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+    document.documentElement.scrollTop = 0
 
     setLoading(true)
     const timer = window.setTimeout(() => setLoading(false), 700)

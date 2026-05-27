@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import './AwardsGallery.css'
 
 const certificates = [
@@ -25,6 +25,21 @@ const marqueeCards = [...certificates, ...certificates]
 
 export default function AwardsGallery() {
   const [selectedImage, setSelectedImage] = useState(null)
+
+  useEffect(() => {
+    if (!selectedImage) {
+      document.body.style.overflow = ''
+      return
+    }
+
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+    document.documentElement.scrollTop = 0
+    document.body.style.overflow = 'hidden'
+
+    return () => {
+      document.body.style.overflow = ''
+    }
+  }, [selectedImage])
 
   return (
     <>

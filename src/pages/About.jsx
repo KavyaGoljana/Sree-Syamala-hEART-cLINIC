@@ -89,6 +89,33 @@ export default function About() {
         </div>
       </section>
 
+      {/* Experience Timeline */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white reveal-on-scroll">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
+            Experience
+          </h2>
+          <div className="h-1 w-24 bg-[#EF4444] mx-auto mb-12"></div>
+
+          <div className="timeline">
+            {[
+              'ASSISTANT PROFESSOR OF CARDIOLOGY KMC ANIPAL',
+              'ASSOCIATE PROFESSOR OF CARDIOLOGY SVIMS TIRUPATHI',
+              'TUTOR OF CARDIOLOGY AMC VISHAKAPATNAM',
+              'SENIOR CONSULTANT INTERVENTIONAL CARDIOLOGIST — HEART INSTITUTE MALAKPET',
+              'SENIOR CONSULTANT INTERVENTIONAL CARDIOLOGIST — DIRECTOR, CARDIAC CATH LAB, GLENEAGLES AWARE HOSPITAL, LB NAGAR, HYDERABAD'
+            ].map((item, idx) => (
+              <div key={idx} className="timeline-item" style={{ ['--i']: idx }}>
+                <div className="timeline-dot" aria-hidden="true"></div>
+                <div className="timeline-card">
+                  <p className="text-sm text-gray-500 mb-1">{`0${idx + 1}`}</p>
+                  <h4 className="font-semibold text-gray-900 leading-tight">{item}</h4>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
       {/* Qualifications */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 reveal-on-scroll">
         <div className="max-w-7xl mx-auto">

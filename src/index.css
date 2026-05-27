@@ -424,3 +424,58 @@ body.theme-dark .awards-side-card {
     bottom: 1rem;
   }
 }
+
+/* Experience Timeline Styles */
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadeInUp 0.6s ease forwards;
+  animation-delay: calc(var(--i) * 0.08s);
+}
+
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #DC2626;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.timeline-card {
+  background: rgba(255,255,255,0.94);
+  border: 1px solid rgba(243,244,246,1);
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 40px rgba(15,23,42,0.06);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 28px 80px rgba(220,38,38,0.12);
+}
+
+body.theme-dark .timeline-card {
+  background: rgba(15,23,42,0.9);
+  border-color: rgba(71,85,105,0.6);
+  box-shadow: 0 12px 40px rgba(2,6,23,0.45);
+}
+
+@media (min-width: 768px) {
+  .timeline-item {
+    gap: 1.5rem;
+  }
+}
